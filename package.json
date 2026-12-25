@@ -1,0 +1,1 @@
+{"description":"W AI by Muhammed Wali — super advanced multi-provider AI","engines":{"node":">=18"},"main":"server.js","name":"w-ai","scripts":{"start":"node server.js"},"version":"1.0.0"}
